@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter & Frame | The Story Doesn't End on the Last Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #1A1A2E;
+      color: #F5F0E8;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+    
+    .paper-texture {
+      background-color: #F5F0E8;
+      background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+      color: #1A1A2E;
+    }
+    
+    .gold-border { border: 1px solid #C9A84C; }
+    .gold-text { color: #C9A84C; }
+    
+    .fade-in {
+      animation: fadeIn 1.5s ease-out forwards;
+      opacity: 0;
+    }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="selection:bg-[#C9A84C] selection:text-[#1A1A2E]">
+
+  <!-- Dark Hero Section -->
+  <header class="min-h-screen flex flex-col items-center justify-center px-6 relative overflow-hidden">
+    <!-- Subtle Background Elements -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://www.transparenttextures.com/patterns/natural-paper-texture.png');"></div>
+    
+    <div class="max-w-4xl w-full text-center fade-in">
+      <div class="mb-12">
+        <span class="gold-text text-xs font-bold uppercase tracking-[0.5em] mb-4 block">Chapter & Frame</span>
+        <h1 class="text-5xl md:text-8xl font-bold leading-tight mb-8">The Story Doesn't End on the Last Page<span class="gold-text">.</span></h1>
+        <p class="text-xl md:text-2xl text-slate-400 mb-12 italic">Literary art prints for the rooms where readers live.</p>
+        <a href="#collection" class="inline-block border-2 border-[#C9A84C] text-[#C9A84C] px-10 py-4 font-bold hover:bg-[#C9A84C] hover:text-[#1A1A2E] transition-all uppercase tracking-widest text-sm">
+          Explore the Collection →
+        </a>
+      </div>
+      
+      <!-- Typographic Lockup Mockup -->
+      <div class="paper-texture p-12 md:p-24 gold-border shadow-2xl relative inline-block transform rotate-1">
+        <div class="max-w-md mx-auto">
+          <p class="serif text-3xl md:text-5xl italic font-bold leading-tight">
+            "Not all those who wander are lost."
+          </p>
+          <div class="h-px bg-[#1A1A2E]/20 w-24 mx-auto my-8"></div>
+          <p class="uppercase tracking-[0.3em] text-xs font-bold opacity-60">J.R.R. Tolkien</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Philosophy -->
+  <section class="py-32 px-6 max-w-5xl mx-auto text-center border-t border-white/5">
+    <h2 class="text-4xl font-bold mb-12 italic">Art for the Annotators.</h2>
+    <p class="text-xl text-slate-400 leading-relaxed max-w-2xl mx-auto">
+      Every book you've ever loved lives somewhere between the spine and the memory. We give that place a frame. For readers who believe a wall should hold more than a color — it should hold a world.
+    </p>
+  </section>
+
+  <!-- Gallery Grid -->
+  <main id="collection" class="max-w-6xl mx-auto px-6 py-24 text-white">
+    <div class="grid md:grid-cols-3 gap-12">
+      
+      <!-- Card 1 -->
+      <div class="group cursor-pointer">
+        <div class="aspect-[3/4] bg-[#F5F0E8] p-8 flex items-center justify-center text-center gold-border transition-transform group-hover:-translate-y-4">
+          <div class="serif text-[#1A1A2E]">
+            <div class="text-6xl mb-6">𓁿</div>
+            <h3 class="text-2xl font-bold italic mb-2">The Gatsby Green</h3>
+            <p class="text-xs uppercase tracking-widest opacity-60">F. Scott Fitzgerald</p>
+          </div>
+        </div>
+        <p class="mt-6 font-bold uppercase text-xs gold-text tracking-widest">Available in Linen Paper</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group cursor-pointer">
+        <div class="aspect-[3/4] bg-[#F5F0E8] p-8 flex items-center justify-center text-center gold-border transition-transform group-hover:-translate-y-4">
+          <div class="serif text-[#1A1A2E]">
+            <div class="text-6xl mb-6">𓆱</div>
+            <h3 class="text-2xl font-bold italic mb-2">The Moby Whale</h3>
+            <p class="text-xs uppercase tracking-widest opacity-60">Herman Melville</p>
+          </div>
+        </div>
+        <p class="mt-6 font-bold uppercase text-xs gold-text tracking-widest">Limited Edition Press</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group cursor-pointer">
+        <div class="aspect-[3/4] bg-[#F5F0E8] p-8 flex items-center justify-center text-center gold-border transition-transform group-hover:-translate-y-4">
+          <div class="serif text-[#1A1A2E]">
+            <div class="text-6xl mb-6">𓊝</div>
+            <h3 class="text-2xl font-bold italic mb-2">The Nevermore</h3>
+            <p class="text-xs uppercase tracking-widest opacity-60">Edgar Allan Poe</p>
+          </div>
+        </div>
+        <p class="mt-6 font-bold uppercase text-xs gold-text tracking-widest">Gothic Series</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Newsletter -->
+  <section class="py-32 px-6 bg-slate-900/50 border-y border-white/5 text-white">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6 italic">First Access.</h2>
+      <p class="text-slate-400 mb-12">Art that outlasts the reading. Prints that become chapters in your own story. Join the list for upcoming collections.</p>
+      <div class="flex flex-col gap-4">
+        <input type="email" placeholder="READERS@DOMAIN.COM" class="bg-transparent border-b border-[#C9A84C] py-4 text-center focus:outline-none font-bold uppercase tracking-widest text-[#C9A84C]" />
+        <button class="gold-text font-black uppercase tracking-[0.3em] text-xs mt-4 hover:opacity-70 transition-opacity">Submit Intent</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-16 text-center text-[10px] text-slate-500 font-bold uppercase tracking-[0.4em]">
+    © 2026 CHAPTER & FRAME . ART | CURATED IN TEXAS
+  </footer>
+
+</body>
+</html>
